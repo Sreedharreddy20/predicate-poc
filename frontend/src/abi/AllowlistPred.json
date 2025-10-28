@@ -1,0 +1,22 @@
+[
+  {
+    "type": "function",
+    "name": "takerAllowed",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "taker",
+        "type": "address"
+      },
+      {
+        "name": "proof",
+        "type": "bytes32[]"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bool"
+      }
+    ]
+  }
+]

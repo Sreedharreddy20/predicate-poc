@@ -1,0 +1,22 @@
+[
+  {
+    "type": "function",
+    "name": "isPriceGte",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "oracle",
+        "type": "address"
+      },
+      {
+        "name": "threshold",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bool"
+      }
+    ]
+  }
+]

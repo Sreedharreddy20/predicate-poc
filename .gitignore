@@ -1,0 +1,21 @@
+cat > .gitignore << 'EOF'
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.turbo/
+frontend/out/
+frontend/.cache/
+frontend/.swc/
+
+# Env
+frontend/.env*
+.env*
+
+# Mac
+.DS_Store
+
+# Foundry
+out/
+cache/
+broadcast/
+EOF

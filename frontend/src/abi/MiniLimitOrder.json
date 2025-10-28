@@ -1,0 +1,189 @@
+[
+  {
+    "type": "function",
+    "name": "fill",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "o",
+        "type": "tuple",
+        "components": [
+          {
+            "name": "maker",
+            "type": "address"
+          },
+          {
+            "name": "sell",
+            "type": "tuple",
+            "components": [
+              {
+                "name": "aType",
+                "type": "uint8"
+              },
+              {
+                "name": "token",
+                "type": "address"
+              },
+              {
+                "name": "tokenId",
+                "type": "uint256"
+              },
+              {
+                "name": "amount",
+                "type": "uint256"
+              }
+            ]
+          },
+          {
+            "name": "buy",
+            "type": "tuple",
+            "components": [
+              {
+                "name": "aType",
+                "type": "uint8"
+              },
+              {
+                "name": "token",
+                "type": "address"
+              },
+              {
+                "name": "tokenId",
+                "type": "uint256"
+              },
+              {
+                "name": "amount",
+                "type": "uint256"
+              }
+            ]
+          },
+          {
+            "name": "expiry",
+            "type": "uint256"
+          },
+          {
+            "name": "salt",
+            "type": "bytes32"
+          },
+          {
+            "name": "predicatesHash",
+            "type": "bytes32"
+          }
+        ]
+      },
+      {
+        "name": "taker",
+        "type": "address"
+      },
+      {
+        "name": "predTargets",
+        "type": "address[]"
+      },
+      {
+        "name": "predData",
+        "type": "bytes[]"
+      },
+      {
+        "name": "v",
+        "type": "uint8"
+      },
+      {
+        "name": "r",
+        "type": "bytes32"
+      },
+      {
+        "name": "s",
+        "type": "bytes32"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "DOMAIN_SEPARATOR",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "hashOrder",
+    "stateMutability": "pure",
+    "inputs": [
+      {
+        "name": "o",
+        "type": "tuple",
+        "components": [
+          {
+            "name": "maker",
+            "type": "address"
+          },
+          {
+            "name": "sell",
+            "type": "tuple",
+            "components": [
+              {
+                "name": "aType",
+                "type": "uint8"
+              },
+              {
+                "name": "token",
+                "type": "address"
+              },
+              {
+                "name": "tokenId",
+                "type": "uint256"
+              },
+              {
+                "name": "amount",
+                "type": "uint256"
+              }
+            ]
+          },
+          {
+            "name": "buy",
+            "type": "tuple",
+            "components": [
+              {
+                "name": "aType",
+                "type": "uint8"
+              },
+              {
+                "name": "token",
+                "type": "address"
+              },
+              {
+                "name": "tokenId",
+                "type": "uint256"
+              },
+              {
+                "name": "amount",
+                "type": "uint256"
+              }
+            ]
+          },
+          {
+            "name": "expiry",
+            "type": "uint256"
+          },
+          {
+            "name": "salt",
+            "type": "bytes32"
+          },
+          {
+            "name": "predicatesHash",
+            "type": "bytes32"
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bytes32"
+      }
+    ]
+  }
+]

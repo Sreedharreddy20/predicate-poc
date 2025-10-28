@@ -1,0 +1,38 @@
+[
+  {
+    "type": "function",
+    "name": "isBefore",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "ts",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "isBetween",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "startTs",
+        "type": "uint256"
+      },
+      {
+        "name": "endTs",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bool"
+      }
+    ]
+  }
+]
